@@ -245,6 +245,8 @@ The neural networks were trained using:
 * Binary classification loss
 * Early stopping
 
+--- 
+
 ## Early Stopping
 
 Early stopping was implemented to reduce overfitting.
