@@ -293,6 +293,8 @@ The purpose of creating multiple models was to determine whether changes in the 
 | F1 Score | 27.53% | 32.97% | 25.31% |
 | ROC-AUC | 0.9290 | 0.9358 | 0.9304 |
 
+---
+
 ### Confusion Matrices
 
 **Model 1:**
